@@ -60,3 +60,39 @@ GitHub: https://github.com/chmali809-spec
 © Ali Tech Works. All rights reserved.
 
 This repository is a product showcase. It does not distribute the proprietary software source code.
+
+
+## Screenshots
+
+### 1. Dashboard
+![Dashboard](assets/screenshots/DASHBOARD.png)
+
+### 2. POS / New Order
+![POS New Order](assets/screenshots/POS%20New%20Order.png)
+
+### 3. Orders Management
+![Orders Management](assets/screenshots/Orders%201212.png)
+
+### 4. Tables Management
+![Tables Management](assets/screenshots/Tables%20Management.png)
+
+### 5. Categories Management
+![Categories Management](assets/screenshots/Categories%20Management.png)
+
+### 6. Products Management
+![Products Management](assets/screenshots/Products%20Management.png)
+
+### 7. Inventory Management
+![Inventory Management](assets/screenshots/Inventory%20Management.png)
+
+### 8. Inventory Transactions
+![Inventory Transactions](assets/screenshots/Inventory%20Transactions.png)
+
+### 9. Kitchen Screen
+![Kitchen Screen](assets/screenshots/Kitchen%20Screen.png)
+
+### 10. Expenses Management
+![Expenses Management](assets/screenshots/Expenses%20Management.png)
+
+### 11. Reports Management
+![Reports Management](assets/screenshots/Reports%20Management.png)
